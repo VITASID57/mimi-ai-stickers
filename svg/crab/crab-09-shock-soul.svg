@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 23 23" width="250" height="250" shape-rendering="crispEdges" role="img" aria-label="灵魂出窍">
+  <style>
+
+    .shiver { animation: shiver 0.28s steps(2, end) infinite; }
+    .soul { animation: soul 2.0s ease-in-out infinite; transform-origin: 0 0; }
+    @keyframes shiver {
+      0% { transform: translateX(-0.35px); }
+      50% { transform: translateX(0.35px); }
+      100% { transform: translateX(-0.35px); }
+    }
+    @keyframes soul {
+      0% { opacity: 0; transform: translate(0px, 4px) scale(0.65); }
+      18% { opacity: 0.9; transform: translate(-1px, 0px) scale(0.95); }
+      55% { opacity: 0.95; transform: translate(1.2px, -4px) scale(1); }
+      85% { opacity: 0.55; transform: translate(-0.8px, -6.5px) scale(0.95); }
+      100% { opacity: 0; transform: translate(0px, -8px) scale(0.85); }
+    }
+    
+  </style>
+  <rect x="8" y="22" width="9" height="1" fill="#000" opacity="0.22"/>
+  <g transform="translate(12, 22)">
+    <g class="shiver">
+            <g class="legs"><rect x="-4" y="-2" width="1" height="2" fill="#D99782"/><rect x="-2" y="-2" width="1" height="2" fill="#D99782"/><rect x="2" y="-2" width="1" height="2" fill="#D99782"/><rect x="4" y="-2" width="1" height="2" fill="#D99782"/></g>
+      <rect x="-5" y="-9" width="11" height="7" fill="#D99782"/>
+      <g class="arm-l"><rect x="-7" y="-4" width="2" height="2" fill="#D99782"/></g>
+      <g class="arm-r"><rect x="6" y="-4" width="2" height="2" fill="#D99782"/></g>
+      <g class="eyes"><rect x="-4" y="-8" width="3" height="3" fill="#FFFFFF"/><rect x="-3" y="-7" width="1" height="1" fill="#161210"/><rect x="2" y="-8" width="3" height="3" fill="#FFFFFF"/><rect x="3" y="-7" width="1" height="1" fill="#161210"/><rect x="0" y="-4" width="1" height="2" fill="#161210"/></g>
+
+    </g>
+  </g>
+  <g transform="translate(12, 10)"><g class="soul">
+    <rect x="-3" y="-3" width="7" height="4" fill="#7DD3FC" opacity="0.92"/>
+    <rect x="-2" y="-3" width="5" height="1" fill="#E0F2FE" opacity="0.9"/>
+    <rect x="-4" y="-1" width="1" height="1" fill="#7DD3FC" opacity="0.88"/>
+    <rect x="4" y="-1" width="1" height="1" fill="#7DD3FC" opacity="0.88"/>
+    <rect x="-2" y="1" width="1" height="1" fill="#7DD3FC" opacity="0.7"/>
+    <rect x="0" y="1" width="1" height="2" fill="#7DD3FC" opacity="0.55"/>
+    <rect x="2" y="1" width="1" height="1" fill="#7DD3FC" opacity="0.7"/>
+    <rect x="-2" y="-2" width="1" height="1" fill="#0369A1"/>
+    <rect x="2" y="-2" width="1" height="1" fill="#0369A1"/>
+  </g></g>
+</svg>

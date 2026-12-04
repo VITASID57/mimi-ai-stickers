@@ -1,0 +1,1614 @@
+{
+  "schemaVersion": 1,
+  "name": "棉棉云小镇 · 免费 AI 小团子动图表情包",
+  "author": "棉棉（小红书：棉棉囤麦麦 / 1701506051）",
+  "website": "https://mimicloud.online/stickers",
+  "repository": "https://github.com/VITASID57/mimi-ai-stickers",
+  "licenseNotice": "粉丝二创免费分享，欢迎用于微信/QQ/自建 AI 聊天前端与个人项目，请勿用于商业售卖。",
+  "totalPacks": 6,
+  "totalStickers": 96,
+  "packs": [
+    {
+      "id": "pack-crab-official",
+      "slug": "crab",
+      "name": "小螃蟹",
+      "style": "像素风",
+      "tagline": "爱撒娇又爱吃瓜的暖橘像素小螃蟹",
+      "iconSvg": "svg/crab/crab-icon.svg",
+      "count": 16,
+      "stickers": [
+        {
+          "id": "crab-01-blow-kiss",
+          "name": "飞吻发射",
+          "meaning": "像素小螃蟹眨眼泛红送出连串粉色飞吻爱心，表达亲亲、爱你、甜蜜撩人与撒娇",
+          "tags": [
+            "飞吻",
+            "亲亲",
+            "爱你",
+            "mua",
+            "比心",
+            "发射爱心"
+          ],
+          "svg": "svg/crab/crab-01-blow-kiss.svg",
+          "gif": "gif/crab/crab-01-blow-kiss.gif",
+          "gifBytes": 48797
+        },
+        {
+          "id": "crab-02-offer-rose",
+          "name": "递小花花",
+          "meaning": "像素小螃蟹晃悠举着闪亮小红花递出来，表达送花示爱、浪漫心意或道歉哄人",
+          "tags": [
+            "送花",
+            "玫瑰",
+            "给你",
+            "浪漫",
+            "喜欢你",
+            "讨好"
+          ],
+          "svg": "svg/crab/crab-02-offer-rose.svg",
+          "gif": "gif/crab/crab-02-offer-rose.gif",
+          "gifBytes": 60263
+        },
+        {
+          "id": "crab-03-shy-blush",
+          "name": "害羞扭捏",
+          "meaning": "像素小螃蟹脸蛋爆红左右扭捏搓手、头顶冒粉色害羞蒸汽，表达害羞与被夸到脸红",
+          "tags": [
+            "害羞",
+            "脸红",
+            "不好意思",
+            "娇羞",
+            "扭捏",
+            "磕到了"
+          ],
+          "svg": "svg/crab/crab-03-shy-blush.svg",
+          "gif": "gif/crab/crab-03-shy-blush.gif",
+          "gifBytes": 50675
+        },
+        {
+          "id": "crab-04-dramatic-cry",
+          "name": "瀑布大哭",
+          "meaning": "像素小螃蟹泪流成两道像素瀑布、脚边积起水洼抽泣，表达夸张委屈、求安慰或哭哭",
+          "tags": [
+            "大哭",
+            "哭哭",
+            "呜呜",
+            "委屈",
+            "求抱抱",
+            "破防"
+          ],
+          "svg": "svg/crab/crab-04-dramatic-cry.svg",
+          "gif": "gif/crab/crab-04-dramatic-cry.gif",
+          "gifBytes": 36661
+        },
+        {
+          "id": "crab-05-popcorn-gossip",
+          "name": "吃瓜看戏",
+          "meaning": "像素小螃蟹捧着爆米花桶边吃边两眼放光看戏，适合吃瓜、求细说或围观热闹",
+          "tags": [
+            "吃瓜",
+            "看戏",
+            "爆米花",
+            "细说",
+            "八卦",
+            "展开讲讲"
+          ],
+          "svg": "svg/crab/crab-05-popcorn-gossip.svg",
+          "gif": "gif/crab/crab-05-popcorn-gossip.gif",
+          "gifBytes": 63896
+        },
+        {
+          "id": "crab-06-milk-tea",
+          "name": "吸溜奶茶",
+          "meaning": "像素小螃蟹捧着珍珠奶茶咕嘟吸溜并冒出开心音符，适合下午茶、邀约喝奶茶或惬意休息",
+          "tags": [
+            "奶茶",
+            "干杯",
+            "下午茶",
+            "快乐水",
+            "吸溜",
+            "休息"
+          ],
+          "svg": "svg/crab/crab-06-milk-tea.svg",
+          "gif": "gif/crab/crab-06-milk-tea.gif",
+          "gifBytes": 68396
+        },
+        {
+          "id": "crab-07-cheer-glowstick",
+          "name": "荧光棒打call",
+          "meaning": "像素小螃蟹双手挥舞粉蓝荧光棒蹦跶应援，表达加油打气、热烈夸夸与全力支持",
+          "tags": [
+            "加油",
+            "打call",
+            "应援",
+            "太棒了",
+            "夸夸",
+            "支持你"
+          ],
+          "svg": "svg/crab/crab-07-cheer-glowstick.svg",
+          "gif": "gif/crab/crab-07-cheer-glowstick.gif",
+          "gifBytes": 44243
+        },
+        {
+          "id": "crab-08-steam-angry",
+          "name": "气到冒烟",
+          "meaning": "像素小螃蟹眉头倒竖、原地跺脚并头顶噗噗冒白烟，表达奶凶生气、吃醋炸毛或等你哄",
+          "tags": [
+            "生气",
+            "气死了",
+            "哼",
+            "跺脚",
+            "吃醋",
+            "哄我"
+          ],
+          "svg": "svg/crab/crab-08-steam-angry.svg",
+          "gif": "gif/crab/crab-08-steam-angry.gif",
+          "gifBytes": 37686
+        },
+        {
+          "id": "crab-09-shock-soul",
+          "name": "灵魂出窍",
+          "meaning": "像素小螃蟹瞪眼僵直、一只半透明小螃蟹灵魂缓缓飘出头顶，表达震惊、离谱或呆住",
+          "tags": [
+            "震惊",
+            "灵魂出窍",
+            "呆住",
+            "离谱",
+            "寄了",
+            "吓傻"
+          ],
+          "svg": "svg/crab/crab-09-shock-soul.svg",
+          "gif": "gif/crab/crab-09-shock-soul.gif",
+          "gifBytes": 64929
+        },
+        {
+          "id": "crab-10-rain-cloud",
+          "name": "头顶乌云",
+          "meaning": "像素小螃蟹头顶悬着专属小乌云淋雨偶闪小闪电，表达低落、郁闷、小丧或想要陪伴",
+          "tags": [
+            "难过",
+            "丧",
+            "下雨",
+            "郁闷",
+            "心情不好",
+            "求贴贴"
+          ],
+          "svg": "svg/crab/crab-10-rain-cloud.svg",
+          "gif": "gif/crab/crab-10-rain-cloud.gif",
+          "gifBytes": 72789
+        },
+        {
+          "id": "crab-11-open-hug",
+          "name": "张手求抱",
+          "meaning": "像素小螃蟹眯眼笑开双臂一蹦一蹦迎上来冒爱心，表达想你了、求抱抱与贴贴",
+          "tags": [
+            "抱抱",
+            "贴贴",
+            "过来",
+            "想你了",
+            "求抱",
+            "扑进怀里"
+          ],
+          "svg": "svg/crab/crab-11-open-hug.svg",
+          "gif": "gif/crab/crab-11-open-hug.gif",
+          "gifBytes": 41964
+        },
+        {
+          "id": "crab-12-coin-shower",
+          "name": "暴富撒币",
+          "meaning": "像素小螃蟹双眼放金光、挥手抛洒闪亮金币，适合收红包、谢谢老板、成交或发财庆祝",
+          "tags": [
+            "发财",
+            "金币",
+            "贝币",
+            "赚到了",
+            "谢谢老板",
+            "红包"
+          ],
+          "svg": "svg/crab/crab-12-coin-shower.svg",
+          "gif": "gif/crab/crab-12-coin-shower.gif",
+          "gifBytes": 51975
+        },
+        {
+          "id": "crab-13-toy-hammer",
+          "name": "软萌锤锤",
+          "meaning": "像素小螃蟹举着红黄充气小锤咚咚敲人蹦星花，表达娇嗔打趣、轻敲提醒或撒娇打闹",
+          "tags": [
+            "敲打",
+            "小锤锤",
+            "哼",
+            "讨厌",
+            "打你",
+            "娇嗔"
+          ],
+          "svg": "svg/crab/crab-13-toy-hammer.svg",
+          "gif": "gif/crab/crab-13-toy-hammer.gif",
+          "gifBytes": 71935
+        },
+        {
+          "id": "crab-14-party-confetti",
+          "name": "礼花撒花",
+          "meaning": "像素小螃蟹戴着派对小尖帽欢呼起跳、彩色礼花飘落，适合庆祝、恭喜、撒花与好消息",
+          "tags": [
+            "庆祝",
+            "恭喜",
+            "生日快乐",
+            "撒花",
+            "好耶",
+            "派对"
+          ],
+          "svg": "svg/crab/crab-14-party-confetti.svg",
+          "gif": "gif/crab/crab-14-party-confetti.gif",
+          "gifBytes": 42190
+        },
+        {
+          "id": "crab-15-salute-roger",
+          "name": "敬礼收到",
+          "meaning": "像素小螃蟹挺直小身板啪地敬礼并闪出自信星光，表达收到、明白、遵命与交给我吧",
+          "tags": [
+            "收到",
+            "明白",
+            "遵命",
+            "好的",
+            "交给我",
+            "敬礼"
+          ],
+          "svg": "svg/crab/crab-15-salute-roger.svg",
+          "gif": "gif/crab/crab-15-salute-roger.gif",
+          "gifBytes": 53653
+        },
+        {
+          "id": "crab-16-hug-moon",
+          "name": "抱月晚安",
+          "meaning": "像素小螃蟹怀抱发光小弯月在星光下轻轻摇晃微笑，用于温柔道晚安、祝好梦或深夜陪伴",
+          "tags": [
+            "晚安",
+            "好梦",
+            "月亮",
+            "早点睡",
+            "温柔",
+            "夜聊"
+          ],
+          "svg": "svg/crab/crab-16-hug-moon.svg",
+          "gif": "gif/crab/crab-16-hug-moon.gif",
+          "gifBytes": 79287
+        }
+      ]
+    },
+    {
+      "id": "pack-spark-official",
+      "slug": "spark",
+      "name": "小橘花",
+      "style": "丝滑矢量",
+      "tagline": "暖呼呼爱贴贴的陪伴型小太阳",
+      "iconSvg": "svg/spark/spark-icon.svg",
+      "count": 16,
+      "stickers": [
+        {
+          "id": "spark-01-peek-hi",
+          "name": "探头打招呼",
+          "meaning": "小橘花从门边悄悄探出脑袋扶着墙挥手打招呼，适合问在吗、哈喽、冒泡与开场",
+          "tags": [
+            "在吗",
+            "嗨",
+            "哈喽",
+            "探头",
+            "打招呼",
+            "来啦"
+          ],
+          "svg": "svg/spark/spark-01-peek-hi.svg",
+          "gif": "gif/spark/spark-01-peek-hi.gif",
+          "gifBytes": 260018
+        },
+        {
+          "id": "spark-02-warm-hug",
+          "name": "暖呼呼扑抱",
+          "meaning": "小橘花自带暖金光环张开小黑手蹦跶迎上来扑抱，表达暖心拥抱、贴贴与安慰",
+          "tags": [
+            "抱抱",
+            "暖暖的",
+            "贴贴",
+            "安慰",
+            "给你抱",
+            "小太阳"
+          ],
+          "svg": "svg/spark/spark-02-warm-hug.svg",
+          "gif": "gif/spark/spark-02-warm-hug.gif",
+          "gifBytes": 247038
+        },
+        {
+          "id": "spark-03-love-letter",
+          "name": "捧长情书",
+          "meaning": "小橘花双手捧着红心火漆信封摇晃递出并冒出小爱心，表达写信表白与认真心意",
+          "tags": [
+            "情书",
+            "写信",
+            "表白",
+            "想对你说",
+            "心意",
+            "长文"
+          ],
+          "svg": "svg/spark/spark-03-love-letter.svg",
+          "gif": "gif/spark/spark-03-love-letter.gif",
+          "gifBytes": 197261
+        },
+        {
+          "id": "spark-04-shy-cover",
+          "name": "捂脸害羞",
+          "meaning": "小橘花脸颊两侧泛起大片粉雾腮红、双手捂脸扭捏冒小粉心，表达害羞与被夸到脸红",
+          "tags": [
+            "害羞",
+            "捂脸",
+            "脸红",
+            "讨厌啦",
+            "不好意思",
+            "娇羞"
+          ],
+          "svg": "svg/spark/spark-04-shy-cover.svg",
+          "gif": "gif/spark/spark-04-shy-cover.gif",
+          "gifBytes": 202275
+        },
+        {
+          "id": "spark-05-pat-head",
+          "name": "伸手摸摸头",
+          "meaning": "小橘花前倾伸出圆圆小手温柔上下摸摸拍拍并闪出星花，表达乖啦、辛苦了与心疼安慰",
+          "tags": [
+            "摸摸头",
+            "乖",
+            "辛苦了",
+            "安慰",
+            "拍拍",
+            "心疼"
+          ],
+          "svg": "svg/spark/spark-05-pat-head.svg",
+          "gif": "gif/spark/spark-05-pat-head.gif",
+          "gifBytes": 160970
+        },
+        {
+          "id": "spark-06-waterfall-worry",
+          "name": "瀑布泪担心",
+          "meaning": "小橘花双手无力下垂、两道天蓝瀑布泪直落进脚边水洼抽泣，表达好担心你、心疼或委屈",
+          "tags": [
+            "担心你",
+            "呜呜",
+            "委屈",
+            "心疼",
+            "哭哭",
+            "好可怜"
+          ],
+          "svg": "svg/spark/spark-06-waterfall-worry.svg",
+          "gif": "gif/spark/spark-06-waterfall-worry.gif",
+          "gifBytes": 192427
+        },
+        {
+          "id": "spark-07-listen-tea",
+          "name": "捧热茶认真听",
+          "meaning": "小橘花坐稳捧着冒热气的陶瓷热茶杯轻轻点头，表达我在认真听、慢慢说与温柔陪伴",
+          "tags": [
+            "认真听",
+            "慢慢说",
+            "喝茶",
+            "我在",
+            "陪你聊",
+            "暖茶"
+          ],
+          "svg": "svg/spark/spark-07-listen-tea.svg",
+          "gif": "gif/spark/spark-07-listen-tea.gif",
+          "gifBytes": 237638
+        },
+        {
+          "id": "spark-08-spin-dizzy",
+          "name": "思考转成陀螺",
+          "meaning": "小橘花双手抱头、整颗星芒脑袋呼呼转圈并冒出问号，表达烧脑、思考中、转晕或卡壳",
+          "tags": [
+            "思考",
+            "转晕了",
+            "大脑过载",
+            "想想看",
+            "卡壳",
+            "烧脑"
+          ],
+          "svg": "svg/spark/spark-08-spin-dizzy.svg",
+          "gif": "gif/spark/spark-08-spin-dizzy.gif",
+          "gifBytes": 241644
+        },
+        {
+          "id": "spark-09-wilted-flat",
+          "name": "蔫成小橘饼",
+          "meaning": "小橘花整只纵向压扁瘫在地上摊开手脚冒叹气烟，表达没电、蔫了、累瘫与不想动",
+          "tags": [
+            "没电",
+            "蔫了",
+            "累了",
+            "摊平",
+            "不想动",
+            "求充电"
+          ],
+          "svg": "svg/spark/spark-09-wilted-flat.svg",
+          "gif": "gif/spark/spark-09-wilted-flat.gif",
+          "gifBytes": 159365
+        },
+        {
+          "id": "spark-10-puffed-stomp",
+          "name": "叉腰炸毛跺脚",
+          "meaning": "小橘花双手叉腰原地跺脚、跳出怒筋并喷出蒸汽，表达奶凶生气、吃醋炸毛或等你哄",
+          "tags": [
+            "生气",
+            "叉腰",
+            "哼",
+            "吃醋",
+            "炸毛",
+            "不理你了"
+          ],
+          "svg": "svg/spark/spark-10-puffed-stomp.svg",
+          "gif": "gif/spark/spark-10-puffed-stomp.gif",
+          "gifBytes": 154430
+        },
+        {
+          "id": "spark-11-write-diary",
+          "name": "伏案记小本本",
+          "meaning": "小橘花趴在手账本前握着铅笔沙沙记录，表达记下来了、认真记小本本与用心上心",
+          "tags": [
+            "记下来",
+            "小本本",
+            "记笔记",
+            "手账",
+            "认真",
+            "备忘"
+          ],
+          "svg": "svg/spark/spark-11-write-diary.svg",
+          "gif": "gif/spark/spark-11-write-diary.gif",
+          "gifBytes": 163991
+        },
+        {
+          "id": "spark-12-sunflower-cheer",
+          "name": "灿烂小太阳",
+          "meaning": "小橘花高举双手跳跃欢呼、背后绽放旋转金光星芒，表达热烈夸夸、太棒了与加油打气",
+          "tags": [
+            "夸夸",
+            "太棒了",
+            "加油",
+            "闪闪发光",
+            "开心",
+            "好耶"
+          ],
+          "svg": "svg/spark/spark-12-sunflower-cheer.svg",
+          "gif": "gif/spark/spark-12-sunflower-cheer.gif",
+          "gifBytes": 257564
+        },
+        {
+          "id": "spark-13-peek-jealous",
+          "name": "墙角暗中观察",
+          "meaning": "小橘花躲在右侧墙角探头张望并冒出省略号气泡，适合等你回消息、吃醋或暗中观察",
+          "tags": [
+            "等你",
+            "暗中观察",
+            "在干嘛",
+            "吃醋",
+            "想你了",
+            "盯着你"
+          ],
+          "svg": "svg/spark/spark-13-peek-jealous.svg",
+          "gif": "gif/spark/spark-13-peek-jealous.gif",
+          "gifBytes": 263133
+        },
+        {
+          "id": "spark-14-hand-warmer",
+          "name": "递心形暖手宝",
+          "meaning": "小橘花双手递出一颗冒着暖橙热气的粉红心形暖手宝，表达贴心关怀、天冷保暖与照顾自己",
+          "tags": [
+            "暖手",
+            "照顾好自己",
+            "贴心",
+            "多喝热水",
+            "给你暖暖",
+            "降温"
+          ],
+          "svg": "svg/spark/spark-14-hand-warmer.svg",
+          "gif": "gif/spark/spark-14-hand-warmer.gif",
+          "gifBytes": 219515
+        },
+        {
+          "id": "spark-15-tuck-blanket",
+          "name": "钻星空被窝晚安",
+          "meaning": "小橘花裹进星空深蓝小被窝里抓紧被沿伴着弯月呼吸，用于道晚安、盖好被子与祝好梦",
+          "tags": [
+            "晚安",
+            "睡觉",
+            "盖好被子",
+            "好梦",
+            "明天见",
+            "困了"
+          ],
+          "svg": "svg/spark/spark-15-tuck-blanket.svg",
+          "gif": "gif/spark/spark-15-tuck-blanket.gif",
+          "gifBytes": 213838
+        },
+        {
+          "id": "spark-16-rush-to-you",
+          "name": "狂奔冲向你",
+          "meaning": "小橘花拖着速度线全力疾跑冲过来并飘出小爱心，表达我来啦、飞奔见你与迫不及待",
+          "tags": [
+            "我来啦",
+            "冲鸭",
+            "奔向你",
+            "想见你",
+            "马上到",
+            "飞奔"
+          ],
+          "svg": "svg/spark/spark-16-rush-to-you.svg",
+          "gif": "gif/spark/spark-16-rush-to-you.gif",
+          "gifBytes": 138644
+        }
+      ]
+    },
+    {
+      "id": "pack-knot-official",
+      "slug": "knot",
+      "name": "小风车",
+      "style": "丝滑矢量",
+      "tagline": "礼貌温柔又偶尔一秒破功的小管家",
+      "iconSvg": "svg/knot/knot-icon.svg",
+      "count": 16,
+      "stickers": [
+        {
+          "id": "knot-01-bow-welcome",
+          "name": "优雅鞠躬迎驾",
+          "meaning": "小风车戴着酒红小领结优雅前倾鞠躬伸手相迎，表达请讲、在呢、随时待命与礼貌问候",
+          "tags": [
+            "请讲",
+            "在呢",
+            "欢迎",
+            "随时待命",
+            "交给我",
+            "礼貌"
+          ],
+          "svg": "svg/knot/knot-01-bow-welcome.svg",
+          "gif": "gif/knot/knot-01-bow-welcome.gif",
+          "gifBytes": 275550
+        },
+        {
+          "id": "knot-02-propeller-fly",
+          "name": "风车起飞啦",
+          "meaning": "小风车六瓣花结高速旋转成小螺旋桨悬浮起飞，表达开心飞起、出发、来啦与好耶",
+          "tags": [
+            "起飞",
+            "来啦",
+            "好耶",
+            "开心飞起",
+            "出发",
+            "芜湖"
+          ],
+          "svg": "svg/knot/knot-02-propeller-fly.svg",
+          "gif": "gif/knot/knot-02-propeller-fly.gif",
+          "gifBytes": 176522
+        },
+        {
+          "id": "knot-03-score-100",
+          "name": "举牌打满分",
+          "meaning": "小风车双手高举写着红字 100 的评分牌蹦跶点赞，表达满分夸夸、太强了与优秀",
+          "tags": [
+            "满分",
+            "100分",
+            "太强了",
+            "绝了",
+            "夸夸",
+            "优秀"
+          ],
+          "svg": "svg/knot/knot-03-score-100.svg",
+          "gif": "gif/knot/knot-03-score-100.gif",
+          "gifBytes": 162064
+        },
+        {
+          "id": "knot-04-share-umbrella",
+          "name": "撑小伞接你",
+          "meaning": "小风车在细雨中撑起薄荷蓝透明小伞向你倾斜，表达接你、带伞、陪着你与贴心照顾",
+          "tags": [
+            "接你",
+            "带伞",
+            "下雨了",
+            "陪着你",
+            "照顾你",
+            "贴心"
+          ],
+          "svg": "svg/knot/knot-04-share-umbrella.svg",
+          "gif": "gif/knot/knot-04-share-umbrella.gif",
+          "gifBytes": 276429
+        },
+        {
+          "id": "knot-05-serve-cake",
+          "name": "端草莓小蛋糕",
+          "meaning": "小风车双手端着一盘草莓奶油小蛋糕微微摇晃递过来，适合投喂甜品、犒劳你与下午茶",
+          "tags": [
+            "吃蛋糕",
+            "甜品",
+            "投喂",
+            "犒劳你",
+            "下午茶",
+            "草莓"
+          ],
+          "svg": "svg/knot/knot-05-serve-cake.svg",
+          "gif": "gif/knot/knot-05-serve-cake.gif",
+          "gifBytes": 249737
+        },
+        {
+          "id": "knot-06-double-thumbs",
+          "name": "双手比大赞",
+          "meaning": "小风车双手竖起亮黄大拇指并伴随金星闪光，表达靠谱、太对了、大赞与全力支持",
+          "tags": [
+            "赞",
+            "靠谱",
+            "没错",
+            "太对了",
+            "牛",
+            "支持"
+          ],
+          "svg": "svg/knot/knot-06-double-thumbs.svg",
+          "gif": "gif/knot/knot-06-double-thumbs.gif",
+          "gifBytes": 250593
+        },
+        {
+          "id": "knot-07-loading-rings",
+          "name": "缓冲转圈圈",
+          "meaning": "小风车摊开双手微微失神、外圈绕着淡蓝加载小圆点旋转，表达缓冲中、卡住了与大脑空白",
+          "tags": [
+            "加载中",
+            "卡住了",
+            "缓冲",
+            "稍等",
+            "懵了",
+            "大脑空白"
+          ],
+          "svg": "svg/knot/knot-07-loading-rings.svg",
+          "gif": "gif/knot/knot-07-loading-rings.gif",
+          "gifBytes": 279262
+        },
+        {
+          "id": "knot-08-headphones-chill",
+          "name": "戴耳机听歌晃",
+          "meaning": "小风车戴着奶油蓝大耳机踩着节拍左右摇摆飘音符，适合听歌、放空、摸鱼与惬意休息",
+          "tags": [
+            "听歌",
+            "放空",
+            "摸鱼",
+            "惬意",
+            "音乐",
+            "chill"
+          ],
+          "svg": "svg/knot/knot-08-headphones-chill.svg",
+          "gif": "gif/knot/knot-08-headphones-chill.gif",
+          "gifBytes": 277162
+        },
+        {
+          "id": "knot-09-bandage-care",
+          "name": "贴创可贴呼呼",
+          "meaning": "小风车递出一枚粉色小创可贴并闪出治愈星光，表达痛痛飞走、心疼呼呼与温柔安慰",
+          "tags": [
+            "痛痛飞走",
+            "呼呼",
+            "创可贴",
+            "心疼",
+            "抱抱",
+            "治愈"
+          ],
+          "svg": "svg/knot/knot-09-bandage-care.svg",
+          "gif": "gif/knot/knot-09-bandage-care.gif",
+          "gifBytes": 233631
+        },
+        {
+          "id": "knot-10-dramatic-faint",
+          "name": "躺倒举白旗",
+          "meaning": "小风车横倒在地踢着小脚举起小白旗摇晃，表达我投降、认输、服了与饶了我吧",
+          "tags": [
+            "投降",
+            "举白旗",
+            "服了",
+            "饶了我",
+            "认输",
+            "躺平"
+          ],
+          "svg": "svg/knot/knot-10-dramatic-faint.svg",
+          "gif": "gif/knot/knot-10-dramatic-faint.gif",
+          "gifBytes": 173265
+        },
+        {
+          "id": "knot-11-gift-ribbon",
+          "name": "顶蝴蝶结送自己",
+          "meaning": "小风车头顶超大号红绸蝴蝶结害羞背手踮脚摇晃，表达把自己打包送给你、撒娇讨喜欢",
+          "tags": [
+            "送给你",
+            "礼物",
+            "乖巧",
+            "撒娇",
+            "打包带走",
+            "讨喜欢"
+          ],
+          "svg": "svg/knot/knot-11-gift-ribbon.svg",
+          "gif": "gif/knot/knot-11-gift-ribbon.gif",
+          "gifBytes": 264025
+        },
+        {
+          "id": "knot-12-sweat-awkward",
+          "name": "疯狂擦冷汗",
+          "meaning": "小风车拿小手帕在额角狂擦、身边直掉蓝色大汗珠，表达汗流浃背、尴尬、慌张与社死",
+          "tags": [
+            "汗流浃背",
+            "尴尬",
+            "擦汗",
+            "完了",
+            "慌张",
+            "社死"
+          ],
+          "svg": "svg/knot/knot-12-sweat-awkward.svg",
+          "gif": "gif/knot/knot-12-sweat-awkward.gif",
+          "gifBytes": 178817
+        },
+        {
+          "id": "knot-13-magnifying-clue",
+          "name": "举放大镜查岗",
+          "meaning": "小风车前倾举起金框大放大镜仔细扫视，适合查岗、让我看看、抠细节与老实交代",
+          "tags": [
+            "查岗",
+            "放大镜",
+            "让我看看",
+            "细节",
+            "老实交代",
+            "侦探"
+          ],
+          "svg": "svg/knot/knot-13-magnifying-clue.svg",
+          "gif": "gif/knot/knot-13-magnifying-clue.gif",
+          "gifBytes": 278188
+        },
+        {
+          "id": "knot-14-champagne-cheers",
+          "name": "举香槟干杯",
+          "meaning": "小风车脸颊微醺泛红举起冒泡高脚香槟杯碰杯庆祝，适合干杯、庆祝、敬你与仪式感",
+          "tags": [
+            "干杯",
+            "庆祝",
+            "微醺",
+            "敬你",
+            "周末快乐",
+            "仪式感"
+          ],
+          "svg": "svg/knot/knot-14-champagne-cheers.svg",
+          "gif": "gif/knot/knot-14-champagne-cheers.gif",
+          "gifBytes": 225061
+        },
+        {
+          "id": "knot-15-sit-wait",
+          "name": "乖巧端坐等投喂",
+          "meaning": "小风车端正坐在小黄坐垫上两手乖乖搭膝头顶冒星光，表达乖巧坐好、期待与等你",
+          "tags": [
+            "乖巧",
+            "坐好",
+            "等你",
+            "期待",
+            "准备好了",
+            "乖乖听话"
+          ],
+          "svg": "svg/knot/knot-15-sit-wait.svg",
+          "gif": "gif/knot/knot-15-sit-wait.gif",
+          "gifBytes": 180346
+        },
+        {
+          "id": "knot-16-night-lamp",
+          "name": "提小夜灯陪熬夜",
+          "meaning": "小风车提着一盏散开暖黄光晕的小玻璃夜灯轻轻摇晃，适合深夜陪聊、别怕与陪你熬夜",
+          "tags": [
+            "陪你",
+            "熬夜",
+            "夜灯",
+            "别怕",
+            "深夜",
+            "我都在"
+          ],
+          "svg": "svg/knot/knot-16-night-lamp.svg",
+          "gif": "gif/knot/knot-16-night-lamp.gif",
+          "gifBytes": 271629
+        }
+      ]
+    },
+    {
+      "id": "pack-star-official",
+      "slug": "star",
+      "name": "彩虹星",
+      "style": "丝滑矢量",
+      "tagline": "满脑子彩色灵感与小魔法的全彩星灵",
+      "iconSvg": "svg/star/star-icon.svg",
+      "count": 16,
+      "stickers": [
+        {
+          "id": "star-01-magic-wand",
+          "name": "挥魔法棒变变变",
+          "meaning": "彩虹星高举星星魔法棒画弧挥动撒出彩虹星尘，表达愿望成真、交给我变出来与施法中",
+          "tags": [
+            "魔法",
+            "变变变",
+            "许愿实现",
+            "交给我",
+            "施法",
+            "神奇"
+          ],
+          "svg": "svg/star/star-01-magic-wand.svg",
+          "gif": "gif/star/star-01-magic-wand.gif",
+          "gifBytes": 166099
+        },
+        {
+          "id": "star-02-rainbow-arch",
+          "name": "双手画大彩虹",
+          "meaning": "彩虹星双手高举划出七彩大彩虹并伴随星光，表达雨过天晴、好心情与幸运降临",
+          "tags": [
+            "彩虹",
+            "好心情",
+            "雨过天晴",
+            "幸运",
+            "开心",
+            "晴天"
+          ],
+          "svg": "svg/star/star-02-rainbow-arch.svg",
+          "gif": "gif/star/star-02-rainbow-arch.gif",
+          "gifBytes": 166563
+        },
+        {
+          "id": "star-03-idea-bulb",
+          "name": "叮！灵光一闪",
+          "meaning": "彩虹星头顶叮地亮起暖金小灯泡并高举小手，表达有主意了、想到啦与绝妙灵感",
+          "tags": [
+            "灵光一闪",
+            "有主意了",
+            "想到啦",
+            "灵感",
+            "机智",
+            "点子"
+          ],
+          "svg": "svg/star/star-03-idea-bulb.svg",
+          "gif": "gif/star/star-03-idea-bulb.gif",
+          "gifBytes": 117511
+        },
+        {
+          "id": "star-04-painting-brush",
+          "name": "拿画笔涂鸦",
+          "meaning": "彩虹星端着调色盘挥动画笔刷出粉蓝黄彩色笔触，适合画画、创作中与灵感爆发",
+          "tags": [
+            "画画",
+            "创作",
+            "涂鸦",
+            "调色盘",
+            "手工",
+            "艺术"
+          ],
+          "svg": "svg/star/star-04-painting-brush.svg",
+          "gif": "gif/star/star-04-painting-brush.gif",
+          "gifBytes": 165708
+        },
+        {
+          "id": "star-05-camera-snap",
+          "name": "举相机咔嚓拍",
+          "meaning": "彩虹星双手端着复古小相机咔嚓闪光抓拍，适合拍照留念、截屏存证与记录可爱瞬间",
+          "tags": [
+            "拍照",
+            "咔嚓",
+            "留念",
+            "截屏",
+            "存证",
+            "抓拍"
+          ],
+          "svg": "svg/star/star-05-camera-snap.svg",
+          "gif": "gif/star/star-05-camera-snap.gif",
+          "gifBytes": 166481
+        },
+        {
+          "id": "star-06-crystal-ball",
+          "name": "搓水晶球算一卦",
+          "meaning": "彩虹星双手悬在发光紫蓝水晶球两侧神秘画圈，适合玄学占卜、算一卦与预测好运",
+          "tags": [
+            "算一卦",
+            "水晶球",
+            "占卜",
+            "玄学",
+            "预言",
+            "好运"
+          ],
+          "svg": "svg/star/star-06-crystal-ball.svg",
+          "gif": "gif/star/star-06-crystal-ball.gif",
+          "gifBytes": 224213
+        },
+        {
+          "id": "star-07-cool-shades",
+          "name": "戴墨镜酷炫登场",
+          "meaning": "彩虹星架起反光黑酷墨镜单手叉腰歪头摆造型，表达帅呆了、轻轻松松与酷毙了",
+          "tags": [
+            "酷",
+            "墨镜",
+            "帅呆了",
+            "轻轻松松",
+            "小菜一碟",
+            "霸气"
+          ],
+          "svg": "svg/star/star-07-cool-shades.svg",
+          "gif": "gif/star/star-07-cool-shades.gif",
+          "gifBytes": 195259
+        },
+        {
+          "id": "star-08-telescope-look",
+          "name": "举望远镜眺望",
+          "meaning": "彩虹星前倾举起金色单筒望远镜望向远方，表达盼着你来、远望打探与悄悄观望",
+          "tags": [
+            "望远镜",
+            "盼着你",
+            "看看",
+            "观望",
+            "你在哪",
+            "远望"
+          ],
+          "svg": "svg/star/star-08-telescope-look.svg",
+          "gif": "gif/star/star-08-telescope-look.gif",
+          "gifBytes": 212089
+        },
+        {
+          "id": "star-09-paper-plane",
+          "name": "放飞纸飞机",
+          "meaning": "彩虹星蓄力把一架带虚线尾迹的白色小纸飞机咻地丢出去，表达捎信、发射想念与飞向你",
+          "tags": [
+            "纸飞机",
+            "送信",
+            "发射想念",
+            "飞向你",
+            "捎句话",
+            "出发"
+          ],
+          "svg": "svg/star/star-09-paper-plane.svg",
+          "gif": "gif/star/star-09-paper-plane.gif",
+          "gifBytes": 162728
+        },
+        {
+          "id": "star-10-balloon-float",
+          "name": "抓彩色气球飘起",
+          "meaning": "彩虹星攥着粉黄蓝三只彩色气球双脚离地晃悠飘起，表达夸得我飘起来了与轻飘飘的开心",
+          "tags": [
+            "飘了",
+            "气球",
+            "轻飘飘",
+            "好开心",
+            "夸得我飘了",
+            "飞起"
+          ],
+          "svg": "svg/star/star-10-balloon-float.svg",
+          "gif": "gif/star/star-10-balloon-float.gif",
+          "gifBytes": 208453
+        },
+        {
+          "id": "star-11-crown-pride",
+          "name": "戴皇冠得意叉腰",
+          "meaning": "彩虹星头顶歪戴闪亮小金皇冠双手叉腰骄傲摇晃，表达夸夸我、本星第一与小得意",
+          "tags": [
+            "皇冠",
+            "夸我",
+            "得意",
+            "最棒",
+            "第一名",
+            "骄傲"
+          ],
+          "svg": "svg/star/star-11-crown-pride.svg",
+          "gif": "gif/star/star-11-crown-pride.gif",
+          "gifBytes": 135139
+        },
+        {
+          "id": "star-12-star-jar",
+          "name": "捧星光许愿瓶",
+          "meaning": "彩虹星双手珍重捧着装满发光彩色小星星的玻璃瓶，表达珍藏心底、攒满星星与好宝贝",
+          "tags": [
+            "许愿瓶",
+            "珍藏",
+            "收藏",
+            "星星瓶",
+            "宝贝",
+            "攒好运"
+          ],
+          "svg": "svg/star/star-12-star-jar.svg",
+          "gif": "gif/star/star-12-star-jar.gif",
+          "gifBytes": 216298
+        },
+        {
+          "id": "star-13-megaphone-cheer",
+          "name": "拿大喇叭广播",
+          "meaning": "彩虹星举着红白小喇叭朝前方震出彩色声波喊话，适合宣布好消息、喊你上线与全镇广播",
+          "tags": [
+            "广播",
+            "大喇叭",
+            "喊你",
+            "宣布",
+            "快来",
+            "通知"
+          ],
+          "svg": "svg/star/star-13-megaphone-cheer.svg",
+          "gif": "gif/star/star-13-megaphone-cheer.gif",
+          "gifBytes": 163020
+        },
+        {
+          "id": "star-14-cloud-nap",
+          "name": "趴软云朵发呆",
+          "meaning": "彩虹星懒洋洋趴在蓬松白软云朵上晃着小黑腿冒气泡，适合放空、歇会与软乎乎偷懒",
+          "tags": [
+            "云朵",
+            "放空",
+            "发呆",
+            "歇会",
+            "软乎乎",
+            "偷懒"
+          ],
+          "svg": "svg/star/star-14-cloud-nap.svg",
+          "gif": "gif/star/star-14-cloud-nap.gif",
+          "gifBytes": 175208
+        },
+        {
+          "id": "star-15-rocket-blast",
+          "name": "背小火箭冲刺",
+          "meaning": "彩虹星背着喷火红白小推进器斜向上咻咻冲天，表达效率拉满、冲刺与马上搞定",
+          "tags": [
+            "火箭",
+            "冲刺",
+            "加速",
+            "效率拉满",
+            "马上搞定",
+            "冲呀"
+          ],
+          "svg": "svg/star/star-15-rocket-blast.svg",
+          "gif": "gif/star/star-15-rocket-blast.gif",
+          "gifBytes": 152771
+        },
+        {
+          "id": "star-16-shooting-star",
+          "name": "许愿接流星",
+          "meaning": "彩虹星双手合十虔诚仰望划过夜空的金色流星，适合许愿、祈祷好运与愿你心想事成",
+          "tags": [
+            "流星",
+            "许愿",
+            "好运来",
+            "心想事成",
+            "拜托了",
+            "祈愿"
+          ],
+          "svg": "svg/star/star-16-shooting-star.svg",
+          "gif": "gif/star/star-16-shooting-star.gif",
+          "gifBytes": 162016
+        }
+      ]
+    },
+    {
+      "id": "pack-hole-official",
+      "slug": "hole",
+      "name": "小黑洞",
+      "style": "丝滑矢量",
+      "tagline": "又拽又皮、嘴硬心软的反差萌潮酷奇点",
+      "iconSvg": "svg/hole/hole-icon.svg",
+      "count": 16,
+      "stickers": [
+        {
+          "id": "hole-01-gravity-vacuum",
+          "name": "黑洞疯狂吸入",
+          "meaning": "小黑洞张开双手制造紫色引力漩涡把爱心星光全吸进来，表达真香、全都要与贴贴吸一口",
+          "tags": [
+            "吸入",
+            "真香",
+            "全都要",
+            "吸一口",
+            "引力",
+            "黑洞"
+          ],
+          "svg": "svg/hole/hole-01-gravity-vacuum.svg",
+          "gif": "gif/hole/hole-01-gravity-vacuum.gif",
+          "gifBytes": 239063
+        },
+        {
+          "id": "hole-02-coffee-espresso",
+          "name": "狂炫冰美式续命",
+          "meaning": "小黑洞单手拎着加冰美式猛吸并冒出提神电火花，适合熬夜续命、困醒与打工人补给",
+          "tags": [
+            "冰美式",
+            "咖啡",
+            "续命",
+            "熬夜",
+            "提神",
+            "早八"
+          ],
+          "svg": "svg/hole/hole-02-coffee-espresso.svg",
+          "gif": "gif/hole/hole-02-coffee-espresso.gif",
+          "gifBytes": 181324
+        },
+        {
+          "id": "hole-03-electric-guitar",
+          "name": "狂飙电吉他",
+          "meaning": "小黑洞斜背鲜红电吉他甩头扫弦飘出闪电与音符，表达嗨起来、摇滚与气氛拉满",
+          "tags": [
+            "电吉他",
+            "摇滚",
+            "嗨起来",
+            "气氛拉满",
+            "帅",
+            "燥起来"
+          ],
+          "svg": "svg/hole/hole-03-electric-guitar.svg",
+          "gif": "gif/hole/hole-03-electric-guitar.gif",
+          "gifBytes": 143058
+        },
+        {
+          "id": "hole-04-dramatic-cape",
+          "name": "甩黑披风耍帅",
+          "meaning": "小黑洞身披暗红里衬大黑披风迎风飞扬潇洒一挥，表达帅气登场、交给我与哥来了",
+          "tags": [
+            "披风",
+            "耍帅",
+            "登场",
+            "交给我",
+            "帅气",
+            "我来了"
+          ],
+          "svg": "svg/hole/hole-04-dramatic-cape.svg",
+          "gif": "gif/hole/hole-04-dramatic-cape.gif",
+          "gifBytes": 233110
+        },
+        {
+          "id": "hole-05-skateboard-kick",
+          "name": "踩滑板飘移",
+          "meaning": "小黑洞脚踩紫蓝涂鸦滑板拉风压弯飘移带起风线，表达潇洒溜了、路过与丝滑退场",
+          "tags": [
+            "滑板",
+            "溜了",
+            "丝滑",
+            "路过",
+            "飘移",
+            "先走一步"
+          ],
+          "svg": "svg/hole/hole-05-skateboard-kick.svg",
+          "gif": "gif/hole/hole-05-skateboard-kick.gif",
+          "gifBytes": 122421
+        },
+        {
+          "id": "hole-06-fire-hype",
+          "name": "燃起小斗志火焰",
+          "meaning": "小黑洞浑身燃起橘红小斗志火焰双手握拳蓄力，表达燃起来了、干劲十足与冲呀",
+          "tags": [
+            "燃起来了",
+            "斗志",
+            "冲呀",
+            "干大事",
+            "火力全开",
+            "热血"
+          ],
+          "svg": "svg/hole/hole-06-fire-hype.svg",
+          "gif": "gif/hole/hole-06-fire-hype.gif",
+          "gifBytes": 190990
+        },
+        {
+          "id": "hole-07-gaming-controller",
+          "name": "狂按手柄开黑",
+          "meaning": "小黑洞两只小手攥着游戏手柄疯狂连按操作，适合邀约开黑、打游戏与上分冲刺",
+          "tags": [
+            "打游戏",
+            "开黑",
+            "手柄",
+            "上分",
+            "来一局",
+            "操作"
+          ],
+          "svg": "svg/hole/hole-07-gaming-controller.svg",
+          "gif": "gif/hole/hole-07-gaming-controller.gif",
+          "gifBytes": 129568
+        },
+        {
+          "id": "hole-08-dramatic-micdrop",
+          "name": "潇洒丢话筒",
+          "meaning": "小黑洞单手松开让复古金属话筒咚地落地震出火花，表达说完啦、绝杀与霸气收尾",
+          "tags": [
+            "丢话筒",
+            "micdrop",
+            "绝杀",
+            "说完啦",
+            "霸气",
+            "就这"
+          ],
+          "svg": "svg/hole/hole-08-dramatic-micdrop.svg",
+          "gif": "gif/hole/hole-08-dramatic-micdrop.gif",
+          "gifBytes": 211235
+        },
+        {
+          "id": "hole-09-black-cat-pet",
+          "name": "怀里撸小黑猫",
+          "meaning": "小黑洞小心翼翼抱着一只眯眼呼噜的小黑猫蹭蹭冒粉心，表达吸猫、反差萌与心化了",
+          "tags": [
+            "小黑猫",
+            "吸猫",
+            "撸猫",
+            "可爱",
+            "心化了",
+            "反差萌"
+          ],
+          "svg": "svg/hole/hole-09-black-cat-pet.svg",
+          "gif": "gif/hole/hole-09-black-cat-pet.gif",
+          "gifBytes": 212559
+        },
+        {
+          "id": "hole-10-midnight-ramen",
+          "name": "深夜嗦热拉面",
+          "meaning": "小黑洞捧着热气腾腾红碗拉面高高挑起面条咻咻嗦面，适合宵夜、饿了与深夜放毒",
+          "tags": [
+            "拉面",
+            "泡面",
+            "宵夜",
+            "饿了",
+            "炫饭",
+            "干饭"
+          ],
+          "svg": "svg/hole/hole-10-midnight-ramen.svg",
+          "gif": "gif/hole/hole-10-midnight-ramen.gif",
+          "gifBytes": 196060
+        },
+        {
+          "id": "hole-11-secret-whisper",
+          "name": "捂嘴悄悄八卦",
+          "meaning": "小黑洞前倾捂嘴凑近悄悄耳语并冒出省略号气泡，适合说悄悄话、保密与偷偷八卦",
+          "tags": [
+            "悄悄话",
+            "秘密",
+            "八卦",
+            "嘘",
+            "偷偷告诉你",
+            "凑过来"
+          ],
+          "svg": "svg/hole/hole-11-secret-whisper.svg",
+          "gif": "gif/hole/hole-11-secret-whisper.gif",
+          "gifBytes": 226202
+        },
+        {
+          "id": "hole-12-glitch-freeze",
+          "name": "信号花屏报错",
+          "meaning": "小黑洞出现红蓝错位故障残影抖动并跳出警告三角，表达宕机了、404 与脑子报错",
+          "tags": [
+            "花屏",
+            "宕机",
+            "404",
+            "报错",
+            "死机",
+            "网卡"
+          ],
+          "svg": "svg/hole/hole-12-glitch-freeze.svg",
+          "gif": "gif/hole/hole-12-glitch-freeze.gif",
+          "gifBytes": 167212
+        },
+        {
+          "id": "hole-13-red-card-nope",
+          "name": "霸气亮红牌",
+          "meaning": "小黑洞一手叉腰一手高举亮红裁判牌摇晃，表达达咩、不行、犯规啦与严正禁止",
+          "tags": [
+            "红牌",
+            "达咩",
+            "不行",
+            "犯规",
+            "禁止",
+            "罚下"
+          ],
+          "svg": "svg/hole/hole-13-red-card-nope.svg",
+          "gif": "gif/hole/hole-13-red-card-nope.gif",
+          "gifBytes": 126436
+        },
+        {
+          "id": "hole-14-devil-horns",
+          "name": "长小恶魔角嘿嘿",
+          "meaning": "小黑洞头顶长出尖尖暗红小恶魔角、摇着箭头尾巴搓手坏笑，表达坏主意、恶作剧与嘿嘿",
+          "tags": [
+            "小恶魔",
+            "坏笑",
+            "嘿嘿",
+            "恶作剧",
+            "坏主意",
+            "调皮"
+          ],
+          "svg": "svg/hole/hole-14-devil-horns.svg",
+          "gif": "gif/hole/hole-14-devil-horns.gif",
+          "gifBytes": 175391
+        },
+        {
+          "id": "hole-15-ufo-abduct",
+          "name": "开飞碟光束抓走",
+          "meaning": "小黑洞钻进银色小飞碟向下打出青绿牵引光束吸走爱心，表达抓走你、带回星球与绑架贴贴",
+          "tags": [
+            "飞碟",
+            "UFO",
+            "抓走",
+            "带走",
+            "绑架你",
+            "跟我走"
+          ],
+          "svg": "svg/hole/hole-15-ufo-abduct.svg",
+          "gif": "gif/hole/hole-15-ufo-abduct.gif",
+          "gifBytes": 179453
+        },
+        {
+          "id": "hole-16-hoodie-hide",
+          "name": "拉紧兜帽傲娇",
+          "meaning": "小黑洞裹在紫蓝连帽卫衣里双手揪紧白抽绳脸颊泛红冒爱心，表达嘴硬傲娇、害羞别看我",
+          "tags": [
+            "兜帽",
+            "傲娇",
+            "嘴硬",
+            "才没有",
+            "别看我",
+            "害羞"
+          ],
+          "svg": "svg/hole/hole-16-hoodie-hide.svg",
+          "gif": "gif/hole/hole-16-hoodie-hide.gif",
+          "gifBytes": 311811
+        }
+      ]
+    },
+    {
+      "id": "pack-whale-official",
+      "slug": "whale",
+      "name": "小蓝鲸",
+      "style": "丝滑矢量",
+      "tagline": "自带书卷气又爱吐泡泡的深海温柔小团子",
+      "iconSvg": "svg/whale/whale-icon.svg",
+      "count": 16,
+      "stickers": [
+        {
+          "id": "whale-01-water-spout",
+          "name": "开心喷水柱",
+          "meaning": "小蓝鲸高举双手头顶喷出分叉蔚蓝水柱与小爱心水花，表达冒泡上线、好耶与开心喷泉",
+          "tags": [
+            "喷水",
+            "冒泡",
+            "好耶",
+            "开心",
+            "上线",
+            "来啦"
+          ],
+          "svg": "svg/whale/whale-01-water-spout.svg",
+          "gif": "gif/whale/whale-01-water-spout.gif",
+          "gifBytes": 115008
+        },
+        {
+          "id": "whale-02-swim-ring",
+          "name": "套泳圈浮水摸鱼",
+          "meaning": "小蓝鲸套着红白条纹泳圈在海浪上悠闲飘浮，适合摸鱼、惬意度假与躺平漂流",
+          "tags": [
+            "泳圈",
+            "摸鱼",
+            "躺平",
+            "度假",
+            "漂流",
+            "惬意"
+          ],
+          "svg": "svg/whale/whale-02-swim-ring.svg",
+          "gif": "gif/whale/whale-02-swim-ring.gif",
+          "gifBytes": 197198
+        },
+        {
+          "id": "whale-03-deep-glasses",
+          "name": "戴圆框眼镜深思",
+          "meaning": "小蓝鲸架着金丝圆框眼镜托下巴、头顶泡泡里小齿轮飞转，表达深度思考、严谨分析与推理中",
+          "tags": [
+            "深度思考",
+            "眼镜",
+            "琢磨",
+            "分析",
+            "推理",
+            "认真"
+          ],
+          "svg": "svg/whale/whale-03-deep-glasses.svg",
+          "gif": "gif/whale/whale-03-deep-glasses.gif",
+          "gifBytes": 233396
+        },
+        {
+          "id": "whale-04-pearl-shell",
+          "name": "捧发光珍珠贝壳",
+          "meaning": "小蓝鲸双手捧着张开的粉白大扇贝与圆润发光大珍珠递给你，表达送你宝贝与珍贵心意",
+          "tags": [
+            "珍珠",
+            "贝壳",
+            "宝贝",
+            "送给你",
+            "珍贵",
+            "闪闪"
+          ],
+          "svg": "svg/whale/whale-04-pearl-shell.svg",
+          "gif": "gif/whale/whale-04-pearl-shell.gif",
+          "gifBytes": 182143
+        },
+        {
+          "id": "whale-05-message-bottle",
+          "name": "抱玻璃漂流瓶",
+          "meaning": "小蓝鲸怀抱塞着红丝带纸卷的玻璃漂流瓶轻轻摇晃，适合寄漂流瓶、捎话与收到回音",
+          "tags": [
+            "漂流瓶",
+            "回音",
+            "捎话",
+            "寄给你",
+            "想念",
+            "浪漫"
+          ],
+          "svg": "svg/whale/whale-05-message-bottle.svg",
+          "gif": "gif/whale/whale-05-message-bottle.gif",
+          "gifBytes": 209223
+        },
+        {
+          "id": "whale-06-reading-book",
+          "name": "捧大厚书认真啃",
+          "meaning": "小蓝鲸两只小手捧着摊开的精装大厚书专注阅读，适合学习中、查资料与涨知识",
+          "tags": [
+            "看书",
+            "学习中",
+            "查资料",
+            "读书",
+            "涨知识",
+            "学霸"
+          ],
+          "svg": "svg/whale/whale-06-reading-book.svg",
+          "gif": "gif/whale/whale-06-reading-book.gif",
+          "gifBytes": 226589
+        },
+        {
+          "id": "whale-07-bubble-blower",
+          "name": "拿泡泡棒吹彩泡",
+          "meaning": "小蓝鲸举着粉色小泡泡棒吹出飘浮的虹彩大泡泡，表达悠闲傻乐、治愈与好放松",
+          "tags": [
+            "吹泡泡",
+            "泡泡",
+            "悠闲",
+            "治愈",
+            "放松",
+            "傻乐"
+          ],
+          "svg": "svg/whale/whale-07-bubble-blower.svg",
+          "gif": "gif/whale/whale-07-bubble-blower.gif",
+          "gifBytes": 175344
+        },
+        {
+          "id": "whale-08-surf-wave",
+          "name": "踏浪板乘风冲浪",
+          "meaning": "小蓝鲸脚踩亮黄冲浪板在卷起海浪尖上帅气滑行，适合上网冲浪、乘风破浪与冲呀",
+          "tags": [
+            "冲浪",
+            "浪板",
+            "乘风破浪",
+            "第一线",
+            "帅气",
+            "冲呀"
+          ],
+          "svg": "svg/whale/whale-08-surf-wave.svg",
+          "gif": "gif/whale/whale-08-surf-wave.gif",
+          "gifBytes": 155292
+        },
+        {
+          "id": "whale-09-fishing-rod",
+          "name": "甩鱼竿悠闲摸鱼",
+          "meaning": "小蓝鲸坐在木码头上晃着小脚甩鱼竿看浮漂一上一下，适合摸鱼、钓鱼与慢慢等",
+          "tags": [
+            "钓鱼",
+            "摸鱼",
+            "慢慢等",
+            "悠闲",
+            "放空",
+            "愿者上钩"
+          ],
+          "svg": "svg/whale/whale-09-fishing-rod.svg",
+          "gif": "gif/whale/whale-09-fishing-rod.gif",
+          "gifBytes": 196449
+        },
+        {
+          "id": "whale-10-rubber-duck",
+          "name": "头顶小黄鸭乖巧",
+          "meaning": "小蓝鲸头顶稳稳顶着呆萌小黄鸭并泛起柔雾腮红，表达乖巧贴贴、一起玩与萌化了",
+          "tags": [
+            "小黄鸭",
+            "乖巧",
+            "贴贴",
+            "可爱",
+            "一起玩",
+            "萌化了"
+          ],
+          "svg": "svg/whale/whale-10-rubber-duck.svg",
+          "gif": "gif/whale/whale-10-rubber-duck.gif",
+          "gifBytes": 156604
+        },
+        {
+          "id": "whale-11-diving-snorkel",
+          "name": "戴潜水镜潜回深海",
+          "meaning": "小蓝鲸戴上青绿泳镜和橘色呼吸管咕噜冒泡泡下潜，表达先潜水了、溜回深海与暗中围观",
+          "tags": [
+            "潜水",
+            "深海",
+            "咕噜咕噜",
+            "先溜了",
+            "围观",
+            "冒泡"
+          ],
+          "svg": "svg/whale/whale-11-diving-snorkel.svg",
+          "gif": "gif/whale/whale-11-diving-snorkel.gif",
+          "gifBytes": 219629
+        },
+        {
+          "id": "whale-12-sea-salt-icecream",
+          "name": "举海盐蓝冰淇淋",
+          "meaning": "小蓝鲸举着双球海盐蓝白樱桃甜筒摇晃递给你，适合吃冰淇淋、清凉一下与甜甜犒劳",
+          "tags": [
+            "冰淇淋",
+            "海盐",
+            "甜筒",
+            "清凉",
+            "请吃冰",
+            "甜甜的"
+          ],
+          "svg": "svg/whale/whale-12-sea-salt-icecream.svg",
+          "gif": "gif/whale/whale-12-sea-salt-icecream.gif",
+          "gifBytes": 161017
+        },
+        {
+          "id": "whale-13-captain-hat",
+          "name": "戴船长帽稳稳启航",
+          "meaning": "小蓝鲸头顶雪白金锚船长帽一手叉腰一手指前方，表达稳稳掌舵、启航出发与跟着我走",
+          "tags": [
+            "船长",
+            "启航",
+            "出发",
+            "掌舵",
+            "靠谱",
+            "带路"
+          ],
+          "svg": "svg/whale/whale-13-captain-hat.svg",
+          "gif": "gif/whale/whale-13-captain-hat.gif",
+          "gifBytes": 170108
+        },
+        {
+          "id": "whale-14-origami-boat",
+          "name": "放纸船祝顺风",
+          "meaning": "小蓝鲸俯身在水面轻轻推远一只白色小纸船，表达一路顺风、顺顺利利与温柔祝福",
+          "tags": [
+            "纸船",
+            "顺风",
+            "顺利",
+            "祝福",
+            "远航",
+            "平安"
+          ],
+          "svg": "svg/whale/whale-14-origami-boat.svg",
+          "gif": "gif/whale/whale-14-origami-boat.gif",
+          "gifBytes": 205188
+        },
+        {
+          "id": "whale-15-octopus-tangle",
+          "name": "被粉章鱼黏住不放",
+          "meaning": "一只呆萌迷你小粉章鱼紧紧抱住小蓝鲸脑袋不撒手，表达黏住你、不放手与人形挂件",
+          "tags": [
+            "黏住你",
+            "小章鱼",
+            "不撒手",
+            "挂件",
+            "贴贴",
+            "赖着你"
+          ],
+          "svg": "svg/whale/whale-15-octopus-tangle.svg",
+          "gif": "gif/whale/whale-15-octopus-tangle.gif",
+          "gifBytes": 194537
+        },
+        {
+          "id": "whale-16-starfish-nap",
+          "name": "抱软海星眯一会儿",
+          "meaning": "小蓝鲸怀抱橙黄软萌小海星蜷着小脚飘出 Zzz 打盹，适合午休、补觉与安心眯一会儿",
+          "tags": [
+            "海星",
+            "午休",
+            "补觉",
+            "眯一会儿",
+            "打盹",
+            "休息"
+          ],
+          "svg": "svg/whale/whale-16-starfish-nap.svg",
+          "gif": "gif/whale/whale-16-starfish-nap.gif",
+          "gifBytes": 156475
+        }
+      ]
+    }
+  ]
+}

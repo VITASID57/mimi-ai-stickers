@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 23 23" width="250" height="250" shape-rendering="crispEdges" role="img" aria-label="张手求抱">
+  <style>
+
+    .bounce { animation: bounce 0.9s ease-in-out infinite; transform-origin: 0 0; }
+    .arm-l { animation: al 0.9s ease-in-out infinite; transform-origin: 0 0; }
+    .arm-r { animation: ar 0.9s ease-in-out infinite; transform-origin: 0 0; }
+    .ht1 { animation: ht 1.4s ease-out infinite; transform-origin: 0 0; }
+    .ht2 { animation: ht 1.4s ease-out -0.7s infinite; transform-origin: 0 0; }
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0px) scale(1.04, 0.96); }
+      45% { transform: translateY(-2px) scale(0.97, 1.05); }
+    }
+    @keyframes al {
+      0%, 100% { transform: rotate(0deg); }
+      45% { transform: rotate(18deg) translate(-0.6px, -0.8px); }
+    }
+    @keyframes ar {
+      0%, 100% { transform: rotate(0deg); }
+      45% { transform: rotate(-18deg) translate(0.6px, -0.8px); }
+    }
+    @keyframes ht {
+      0% { opacity: 0; transform: translateY(2px) scale(0.6); }
+      25% { opacity: 1; transform: translateY(-1px) scale(1); }
+      85% { opacity: 1; transform: translateY(-4px) scale(1); }
+      100% { opacity: 0; transform: translateY(-5.5px) scale(0.8); }
+    }
+    
+  </style>
+  <rect x="8" y="22" width="9" height="1" fill="#000" opacity="0.22"/>
+  <g transform="translate(7, 7)"><g class="ht1"><g transform="translate(0,0)"><rect x="0" y="0" width="1" height="1" fill="#FF5C8A"/><rect x="2" y="0" width="1" height="1" fill="#FF5C8A"/><rect x="0" y="1" width="3" height="1" fill="#FF5C8A"/><rect x="1" y="2" width="1" height="1" fill="#FF5C8A"/></g></g></g>
+  <g transform="translate(15, 6)"><g class="ht2"><g transform="translate(0,0)"><rect x="0" y="0" width="1" height="1" fill="#FF85A6"/><rect x="2" y="0" width="1" height="1" fill="#FF85A6"/><rect x="0" y="1" width="3" height="1" fill="#FF85A6"/><rect x="1" y="2" width="1" height="1" fill="#FF85A6"/></g></g></g>
+  <g transform="translate(12, 22)">
+    <g class="bounce">
+            <g class="legs"><rect x="-4" y="-2" width="1" height="2" fill="#DE886D"/><rect x="-2" y="-2" width="1" height="2" fill="#DE886D"/><rect x="2" y="-2" width="1" height="2" fill="#DE886D"/><rect x="4" y="-2" width="1" height="2" fill="#DE886D"/></g>
+      <rect x="-5" y="-9" width="11" height="7" fill="#DE886D"/>
+      <g class="arm-l"><g transform="translate(-5, -6)"><g class="arm-l"><rect x="-3" y="-1" width="3" height="2" fill="#DE886D"/></g></g></g>
+      <g class="arm-r"><g transform="translate(6, -6)"><g class="arm-r"><rect x="0" y="-1" width="3" height="2" fill="#DE886D"/></g></g></g>
+      <g class="eyes"><rect x="-4" y="-6" width="1" height="1" fill="#161210"/><rect x="-3" y="-7" width="1" height="1" fill="#161210"/><rect x="-2" y="-6" width="1" height="1" fill="#161210"/><rect x="2" y="-6" width="1" height="1" fill="#161210"/><rect x="3" y="-7" width="1" height="1" fill="#161210"/><rect x="4" y="-6" width="1" height="1" fill="#161210"/></g>
+      <rect x="-4" y="-5" width="1" height="1" fill="#FF6B7A"/>
+      <rect x="4" y="-5" width="1" height="1" fill="#FF6B7A"/>
+      <rect x="-1" y="-5" width="3" height="1" fill="#9E2A3B"/>
+
+    </g>
+  </g>
+</svg>

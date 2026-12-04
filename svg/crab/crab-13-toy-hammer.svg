@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 23 23" width="250" height="250" shape-rendering="crispEdges" role="img" aria-label="软萌锤锤">
+  <style>
+
+    .bonk-body { animation: bb 0.85s ease-in-out infinite; transform-origin: 0 0; }
+    .hammer { animation: hm 0.85s cubic-bezier(0.3, 0, 0.2, 1) infinite; transform-origin: 0 0; }
+    .impact { animation: imp 0.85s steps(1, end) infinite; }
+    @keyframes bb {
+      0%, 100% { transform: rotate(-3deg); }
+      35% { transform: rotate(-7deg) translateY(-0.5px); }
+      55% { transform: rotate(5deg) translateY(0.4px); }
+    }
+    @keyframes hm {
+      0%, 100% { transform: rotate(-18deg); }
+      35% { transform: rotate(-42deg); }
+      54% { transform: rotate(52deg); }
+      65% { transform: rotate(36deg); }
+    }
+    @keyframes imp {
+      0%, 50%, 72%, 100% { opacity: 0; }
+      51%, 71% { opacity: 1; }
+    }
+    
+  </style>
+  <rect x="6" y="22" width="9" height="1" fill="#000" opacity="0.22"/>
+  <g transform="translate(10, 22)">
+    <g class="bonk-body">
+            <g class="legs"><rect x="-4" y="-2" width="1" height="2" fill="#DE886D"/><rect x="-2" y="-2" width="1" height="2" fill="#DE886D"/><rect x="2" y="-2" width="1" height="2" fill="#DE886D"/><rect x="4" y="-2" width="1" height="2" fill="#DE886D"/></g>
+      <rect x="-5" y="-9" width="11" height="7" fill="#DE886D"/>
+      <g class="arm-l"><rect x="-7" y="-6" width="2" height="2" fill="#DE886D"/></g>
+      <g class="arm-r"><g transform="translate(6, -6)"><g class="hammer"><rect x="0" y="-1" width="2" height="2" fill="#DE886D"/><rect x="1" y="-6" width="1" height="6" fill="#F59E0B"/><rect x="-1" y="-9" width="5" height="3" fill="#FF5C77"/><rect x="-1" y="-9" width="1" height="3" fill="#FDE047"/><rect x="3" y="-9" width="1" height="3" fill="#FDE047"/><rect x="0" y="-8" width="2" height="1" fill="#FFA6B8"/></g></g></g>
+      <g class="eyes"><rect x="-3" y="-7" width="1" height="2" fill="#161210"/><rect x="3" y="-7" width="1" height="2" fill="#161210"/><rect x="-4" y="-8" width="2" height="1" fill="#161210"/><rect x="3" y="-8" width="2" height="1" fill="#161210"/></g>
+      <rect x="-4" y="-5" width="1" height="1" fill="#FF6B7A"/>
+      <rect x="4" y="-5" width="1" height="1" fill="#FF6B7A"/>
+
+    </g>
+  </g>
+  <g class="impact"><g transform="translate(20,14)"><rect x="1" y="0" width="1" height="3" fill="#F59E0B"/><rect x="0" y="1" width="3" height="1" fill="#F59E0B"/><rect x="1" y="1" width="1" height="1" fill="#FFFFFF"/></g></g>
+</svg>

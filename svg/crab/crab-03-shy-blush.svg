@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 23 23" width="250" height="250" shape-rendering="crispEdges" role="img" aria-label="害羞扭捏">
+  <style>
+
+    .wiggle { animation: wiggle 1.4s ease-in-out infinite; transform-origin: 0 0; }
+    .steam-l { animation: steam 1.4s ease-out infinite; transform-origin: 0 0; }
+    .steam-r { animation: steam 1.4s ease-out -0.7s infinite; transform-origin: 0 0; }
+    .fidget { animation: fidget 0.7s ease-in-out infinite; transform-origin: 0 0; }
+    @keyframes wiggle {
+      0%, 100% { transform: rotate(-4deg) translateX(-0.6px); }
+      50% { transform: rotate(4deg) translateX(0.6px); }
+    }
+    @keyframes fidget {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-0.6px); }
+    }
+    @keyframes steam {
+      0% { opacity: 0; transform: translate(0px, 1px) scale(0.65); }
+      22% { opacity: 1; transform: translate(0px, -1.2px) scale(1); }
+      80% { opacity: 0.85; transform: translate(0px, -4.5px) scale(1.1); }
+      100% { opacity: 0; transform: translate(0px, -6px) scale(0.9); }
+    }
+    
+  </style>
+  <rect x="8" y="22" width="9" height="1" fill="#000" opacity="0.22"/>
+  <g transform="translate(8, 10)"><g class="steam-l">
+    <rect x="0" y="1" width="3" height="2" fill="#FF85A1"/>
+    <rect x="1" y="0" width="1" height="1" fill="#FFC2D1"/>
+  </g></g>
+  <g transform="translate(15, 10)"><g class="steam-r">
+    <rect x="0" y="1" width="3" height="2" fill="#FF85A1"/>
+    <rect x="1" y="0" width="1" height="1" fill="#FFC2D1"/>
+  </g></g>
+  <g transform="translate(12, 22)">
+    <g class="wiggle">
+            <g class="legs"><rect x="-4" y="-2" width="1" height="2" fill="#DE886D"/><rect x="-2" y="-2" width="1" height="2" fill="#DE886D"/><rect x="2" y="-2" width="1" height="2" fill="#DE886D"/><rect x="4" y="-2" width="1" height="2" fill="#DE886D"/></g>
+      <rect x="-5" y="-9" width="11" height="7" fill="#DE886D"/>
+      <g class="arm-l"><g class="fidget"><rect x="-6" y="-5" width="2" height="2" fill="#F2AC94"/></g></g>
+      <g class="arm-r"><g class="fidget"><rect x="5" y="-5" width="2" height="2" fill="#F2AC94"/></g></g>
+      <g class="eyes"><rect x="-3" y="-6" width="1" height="1" fill="#161210"/><rect x="-2" y="-7" width="1" height="1" fill="#161210"/><rect x="2" y="-7" width="1" height="1" fill="#161210"/><rect x="3" y="-6" width="1" height="1" fill="#161210"/></g>
+      <rect x="-4" y="-5" width="2" height="1" fill="#FF4769"/>
+      <rect x="3" y="-5" width="2" height="1" fill="#FF4769"/>
+      <rect x="-3" y="-4" width="1" height="1" fill="#FF859A"/>
+      <rect x="3" y="-4" width="1" height="1" fill="#FF859A"/>
+      <rect x="0" y="-4" width="1" height="1" fill="#161210" opacity="0.75"/>
+
+    </g>
+  </g>
+</svg>

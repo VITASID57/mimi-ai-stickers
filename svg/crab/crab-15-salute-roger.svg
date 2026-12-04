@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 23 23" width="250" height="250" shape-rendering="crispEdges" role="img" aria-label="敬礼收到">
+  <style>
+
+    .stand { animation: stand 1.6s ease-in-out infinite; transform-origin: 0 0; }
+    .salute { animation: salute 1.6s ease-in-out infinite; transform-origin: 0 0; }
+    .star { animation: star 1.6s ease-out infinite; transform-origin: 0 0; }
+    @keyframes stand {
+      0%, 100% { transform: scale(1, 1); }
+      18% { transform: scale(0.95, 1.07); }
+      32%, 82% { transform: scale(0.98, 1.04); }
+    }
+    @keyframes salute {
+      0%, 10%, 92%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+      20%, 84% { transform: translate(-1.2px, -4px) rotate(-10deg); }
+    }
+    @keyframes star {
+      0%, 20%, 84%, 100% { opacity: 0; transform: scale(0.45); }
+      32%, 72% { opacity: 1; transform: scale(1.1); }
+    }
+    
+  </style>
+  <rect x="8" y="22" width="9" height="1" fill="#000" opacity="0.22"/>
+  <g transform="translate(12, 22)">
+    <g class="stand">
+            <g class="legs"><rect x="-4" y="-2" width="1" height="2" fill="#DE886D"/><rect x="-2" y="-2" width="1" height="2" fill="#DE886D"/><rect x="2" y="-2" width="1" height="2" fill="#DE886D"/><rect x="4" y="-2" width="1" height="2" fill="#DE886D"/></g>
+      <rect x="-5" y="-9" width="11" height="7" fill="#DE886D"/>
+      <g class="arm-l"><rect x="-7" y="-5" width="2" height="2" fill="#DE886D"/></g>
+      <g class="arm-r"><g transform="translate(6, -5)"><g class="salute"><rect x="-1" y="-1" width="3" height="2" fill="#F2AC94"/><rect x="-1" y="1" width="3" height="1" fill="#B85C42"/></g></g></g>
+      <g class="eyes"><rect x="-3" y="-7" width="1" height="2" fill="#161210"/><rect x="3" y="-7" width="1" height="2" fill="#161210"/></g>
+      <rect x="-4" y="-10" width="9" height="1" fill="#1E3A8A"/>
+      <rect x="-3" y="-12" width="7" height="2" fill="#2563EB"/>
+      <rect x="0" y="-11" width="1" height="1" fill="#FDE047"/>
+      <rect x="-4" y="-5" width="1" height="1" fill="#F68B96"/>
+      <rect x="4" y="-5" width="1" height="1" fill="#F68B96"/>
+      <rect x="0" y="-4" width="1" height="1" fill="#161210" opacity="0.7"/>
+
+    </g>
+  </g>
+  <g transform="translate(18, 7)"><g class="star"><g transform="translate(0,0)"><rect x="1" y="0" width="1" height="3" fill="#F59E0B"/><rect x="0" y="1" width="3" height="1" fill="#F59E0B"/><rect x="1" y="1" width="1" height="1" fill="#FFFFFF"/></g></g></g>
+</svg>
